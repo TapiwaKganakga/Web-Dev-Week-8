@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Labour Studio — Contact</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <body class="fade-in">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Labour Studio</a>
+      <button id="navToggle4" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="site-nav" id="siteNav4">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Contact Us</h1>
+    <p>Send a message and we'll get back within 2 business days.</p>
+
+    <form id="contactForm" class="contact-form" novalidate>
+      <label for="name">Full name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit" class="btn primary">Send Message</button>
+      <p id="formMsg" class="form-msg" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© Labour Studio • Built for assignment</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
